@@ -1,0 +1,3 @@
+import sqlite
+
+connection = sqlite3.connect("database.db")
